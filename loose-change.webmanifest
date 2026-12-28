@@ -1,0 +1,24 @@
+{
+  "name": "Loose Change",
+  "short_name": "Loose Change",
+  "description": "A pocket arcade by WikyWiky Studios.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a1233",
+  "theme_color": "#1a1233",
+  "icons": [
+    {
+      "src": "loose-change-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "loose-change-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
